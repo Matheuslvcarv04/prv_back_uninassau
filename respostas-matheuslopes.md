@@ -39,4 +39,4 @@ Define quais arquivos ou pastas o Git deve ignorar e não versionar.
 
 10. Qual é a função do README.md?
 
-É o arquivo de documentação do projeto, usado para explicar o funcionamento, instalação e uso.
+É o arquivo de documentação do projeto, usado para explicar o funcionamento, instalação e uso. 
